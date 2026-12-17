@@ -1,28 +1,18 @@
-# Pokedex
+# Pokédex
 
-- Just another Pokedex build on Vue.js, Quasar Framework with API from PokéAPI and picture from pokeapi-sprites
-- Live demo at: https://pokedex.tranmani.com/
+[Open the live Pokédex](https://pokedex.tranmani.com/)
 
-### If you want to build on your computer:
+I built my first Pokédex at university with Vue, Quasar and PokéAPI. That version is preserved in [v1](v1/) with its [original notes](v1/README.md) and [source code](v1/src/). The original dependencies are historical, so use an isolated environment if you explore the old build.
 
-```bash
-git clone https://github.com/tranmani/pokedex.git
+The live site has grown into **Dex Atlas**, a mobile guide for players and card collectors. Its current implementation is maintained separately.
 
-cd pokedex
+- [Look up a Pokémon](https://pokedex.tranmani.com/pokemon/pikachu/) and explore stats, evolutions, matchups and game-specific records.
+- [Build a team](https://pokedex.tranmani.com/team/) and check coverage.
+- [Search cards and sets](https://pokedex.tranmani.com/tcg/), [plan a binder](https://pokedex.tranmani.com/tcg/binder/) or [test a deck](https://pokedex.tranmani.com/tcg/decks/).
+- [Save a guide for offline use](https://pokedex.tranmani.com/offline/).
 
-npm install
+## Credits
 
-quasar dev
-```
+The original project used [PokéAPI](https://pokeapi.co/) and linked to assets from [PokéAPI Sprites](https://github.com/PokeAPI/sprites). See [current sources and credits](https://pokedex.tranmani.com/sources/) for the live edition.
 
-### Build the app for production
-
-```bash
-quasar build
-```
-
-Pokemon sprite sources:
-
-- https://unpkg.com/pokeapi-sprites@2.0.4/sprites/pokemon/other/dream-world/1.svg
-- https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif
-- https://unpkg.com/css-chain-test@1.0.13/src/PokeApi-Explorer.html
+Dex Atlas is an independent fan reference. Pokémon and Pokémon character names are trademarks of Nintendo. No affiliation with or endorsement by Nintendo, Creatures, GAME FREAK or The Pokémon Company.
